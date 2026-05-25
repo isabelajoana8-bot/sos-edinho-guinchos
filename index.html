@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="google-site-verification" content="AQUI_COLOQUE_SEU_CODIGO_DE_VERIFICACAO" />
+  <title>SOS EDINHO GUINCHOS | Guincho e Reboque Profissional - São Paulo</title>
+  <!-- Font Awesome 6 (ícones) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #ffffff;
+      color: #1a2c3e;
+      scroll-behavior: smooth;
+      line-height: 1.5;
+    }
+
+    :root {
+      --primary: #c1121f;
+      --primary-dark: #a00f1a;
+      --primary-light: #fde7e9;
+      --secondary: #0b2b3d;
+      --secondary-light: #1a4b6e;
+      --dark: #0f172a;
+      --gray-50: #f8fafc;
+      --gray-100: #f1f5f9;
+      --gray-200: #e2e8f0;
+      --gray-300: #cbd5e1;
+      --gray-400: #94a3b8;
+      --gray-500: #64748b;
+      --gray-600: #475569;
+      --gray-700: #334155;
+      --gray-800: #1e293b;
+      --gray-900: #0f172a;
+      --white: #ffffff;
+      --black: #000000;
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+      --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* TIPOGRAFIA */
+    h1, h2, h3, h4 {
+      font-family: 'Space Grotesk', monospace;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    /* BOTÕES */
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* LOGOTIPO */
+    .logo img {
+      height: 60px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+      filter: none;
+    }
+
+    /* NAVBAR - FUNDO PRETO */
+    .navbar {
+      background: var(--black);
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .nav-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--white);
+      transition: 0.2s;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+    .btn-whats-nav {
+      background: var(--primary);
+      color: white;
+      padding: 10px 24px;
+      border-radius: 40px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: 0.2s;
+      font-size: 0.9rem;
+    }
+    .btn-whats-nav:hover {
+      background: var(--primary-dark);
+      transform: scale(1.02);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(135deg, #0a1622 0%, #0f2a3a 100%);
+      color: white;
+      padding: 100px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path fill="rgba(193,18,31,0.05)" d="M0 0h200v200H0z"/><path d="M100 0L0 100l100 100 100-100z" fill="rgba(193,18,31,0.03)"/></svg>');
+      background-size: 60px;
+      opacity: 0.3;
+    }
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 60px;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-content {
+      flex: 1;
+    }
+    .hero-badge {
+      background: rgba(193,18,31,0.15);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      margin-bottom: 24px;
+      border: 1px solid rgba(193,18,31,0.3);
+      backdrop-filter: blur(4px);
+    }
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+    .hero-content h1 span {
+      color: var(--primary);
+    }
+    .hero-desc {
+      font-size: 1.1rem;
+      opacity: 0.85;
+      margin-bottom: 32px;
+      max-width: 90%;
+      line-height: 1.6;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 48px;
+      margin: 40px 0;
+      padding: 20px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .stat-number {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: block;
+      font-family: 'Space Grotesk', monospace;
+    }
+    .stat-label {
+      font-size: 0.8rem;
+      opacity: 0.7;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hero-image {
+      flex: 0.9;
+      text-align: center;
+    }
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: var(--shadow-2xl);
+      object-fit: cover;
+      max-height: 420px;
+      width: auto;
+    }
+
+    /* SERVIÇOS */
+    .services {
+      padding: 100px 0;
+      background: var(--gray-50);
+    }
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 60px;
+    }
+    .section-header h2 {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+      color: var(--secondary);
+    }
+    .section-header p {
+      color: var(--gray-600);
+      font-size: 1.1rem;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+    .service-card {
+      background: white;
+      border-radius: 24px;
+      padding: 40px 28px;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--gray-200);
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-xl);
+      border-color: var(--primary-light);
+    }
+    .service-icon {
+      background: var(--primary-light);
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 24px;
+      margin: 0 auto 24px;
+      transition: 0.3s;
+    }
+    .service-card:hover .service-icon {
+      background: var(--primary);
+    }
+    .service-card:hover .service-icon i {
+      color: white;
+    }
+    .service-icon i {
+      font-size: 2.2rem;
+      color: var(--primary);
+      transition: 0.3s;
+    }
+    .service-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      color: var(--secondary);
+    }
+    .service-card p {
+      color: var(--gray-600);
+      line-height: 1.6;
+    }
+
+    /* ENDEREÇO */
+    .address-section {
+      padding: 100px 0;
+      background: white;
+    }
+    .address-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: stretch;
+    }
+    .address-info {
+      flex: 1;
+      background: var(--gray-50);
+      border-radius: 28px;
+      padding: 40px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--gray-200);
+    }
+    .address-info .icon-large {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+    .address-info h3 {
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+      color: var(--secondary);
+    }
+    .address-detail {
+      font-size: 1rem;
+      margin: 20px 0;
+      color: var(--gray-700);
+      line-height: 1.6;
+    }
+    .address-info p {
+      margin: 16px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--gray-600);
+    }
+    .address-info p i {
+      width: 24px;
+      color: var(--primary);
+      font-size: 1.1rem;
+    }
+    .map-placeholder {
+      flex: 1;
+      background: linear-gradient(135deg, var(--gray-100) 0%, var(--gray-200) 100%);
+      border-radius: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .map-placeholder i {
+      font-size: 3rem;
+      background: white;
+      padding: 18px;
+      border-radius: 60px;
+      color: var(--primary);
+      box-shadow: var(--shadow-lg);
+    }
+    .map-placeholder span {
+      font-weight: 600;
+      color: var(--secondary);
+      background: white;
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 0.9rem;
+    }
+
+    /* FORMULÁRIO */
+    .form-section {
+      padding: 100px 0;
+      background: var(--gray-50);
+    }
+    .form-card {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 32px;
+      padding: 48px 56px;
+      box-shadow: var(--shadow-xl);
+      border: 1px solid var(--gray-200);
+    }
+    .form-card h2 {
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    .form-card > p {
+      text-align: center;
+      color: var(--gray-600);
+      margin-bottom: 32px;
+    }
+    .form-group {
+      margin-bottom: 24px;
+    }
+    .form-group label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      color: var(--secondary);
+    }
+    .form-group label i {
+      color: var(--primary);
+      margin-right: 8px;
+      width: 20px;
+    }
+    .form-group input, .form-group textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid var(--gray-200);
+      border-radius: 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+      background: var(--gray-50);
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(193,18,31,0.1);
+      background: white;
+    }
+    .btn-submit {
+      background: var(--primary);
+      color: white;
+      width: 100%;
+      padding: 16px;
+      font-weight: 700;
+      border: none;
+      border-radius: 16px;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 16px;
+      box-shadow: var(--shadow-md);
+    }
+    .btn-submit:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+    .whats-link-form {
+      text-align: center;
+      margin-top: 28px;
+      padding: 14px;
+      background: var(--primary-light);
+      border-radius: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+    .whats-link-form i {
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+    .whats-link-form a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--gray-900);
+      color: var(--gray-400);
+      padding: 64px 0 32px;
+      border-top: 1px solid var(--gray-800);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-brand {
+      grid-column: span 1;
+    }
+    .footer-logo img {
+      height: 55px;
+      width: auto;
+      object-fit: contain;
+      margin-bottom: 20px;
+      filter: none;
+    }
+    .footer-brand p {
+      color: var(--gray-400);
+      font-size: 0.85rem;
+      line-height: 1.6;
+      margin: 16px 0;
+    }
+    .footer-cert {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.05);
+      padding: 6px 12px;
+      border-radius: 100px;
+      font-size: 0.7rem;
+      color: var(--gray-300);
+    }
+    .footer-col h4 {
+      color: white;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+      letter-spacing: 0.5px;
+      position: relative;
+      display: inline-block;
+    }
+    .footer-col h4::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+    .footer-col ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer-col ul li {
+      margin-bottom: 12px;
+    }
+    .footer-col ul li a {
+      color: var(--gray-400);
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .footer-col ul li a i {
+      font-size: 0.75rem;
+      color: var(--primary);
+      opacity: 0.7;
+    }
+    .footer-col ul li a:hover {
+      color: var(--primary);
+      transform: translateX(4px);
+    }
+    .footer-contact-info p {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--gray-400);
+    }
+    .footer-contact-info p i {
+      width: 24px;
+      color: var(--primary);
+      font-size: 0.9rem;
+    }
+    .social-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .social-links a {
+      background: rgba(255,255,255,0.05);
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      color: var(--gray-300);
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+    .social-links a:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-3px);
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.75rem;
+    }
+    .footer-bottom .legal-links {
+      display: flex;
+      gap: 24px;
+    }
+    .footer-bottom .legal-links a {
+      color: var(--gray-500);
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .footer-bottom .legal-links a:hover {
+      color: var(--primary);
+    }
+    .footer-bottom p {
+      color: var(--gray-500);
+    }
+    .footer-bottom p i {
+      color: var(--gray-500);
+      margin: 0 2px;
+    }
+
+    /* WHATSAPP FLUTUANTE COM ANIMAÇÃO */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--primary);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      color: white;
+      box-shadow: var(--shadow-xl);
+      transition: all 0.3s ease;
+      z-index: 1000;
+      text-decoration: none;
+      animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(193, 18, 31, 0.7);
+        transform: scale(1);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(193, 18, 31, 0);
+        transform: scale(1.05);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(193, 18, 31, 0);
+        transform: scale(1);
+      }
+    }
+    
+    .whatsapp-float:hover {
+      background: var(--primary-dark);
+      transform: scale(1.1) rotate(5deg);
+      animation: none;
+      box-shadow: var(--shadow-2xl);
+    }
+    
+    .whatsapp-float::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--primary);
+      opacity: 0.5;
+      animation: ripple 2s infinite;
+      z-index: -1;
+    }
+    
+    @keyframes ripple {
+      0% {
+        transform: scale(1);
+        opacity: 0.5;
+      }
+      100% {
+        transform: scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+      }
+    }
+    @media (max-width: 900px) {
+      .container {
+        padding: 0 24px;
+      }
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+      .hero-stats {
+        gap: 30px;
+      }
+      .form-card {
+        padding: 32px 28px;
+      }
+      .nav-flex {
+        flex-direction: column;
+      }
+      .nav-links {
+        gap: 24px;
+      }
+      .logo img {
+        height: 50px;
+      }
+      .footer-logo img {
+        height: 45px;
+      }
+    }
+    @media (max-width: 640px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .footer-col h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      .footer-col ul li a {
+        justify-content: center;
+      }
+      .footer-contact-info p {
+        justify-content: center;
+      }
+      .social-links {
+        justify-content: center;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-bottom .legal-links {
+        justify-content: center;
+      }
+      .footer-logo img {
+        height: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">
+      <img src="https://i.im.ge/QMLii8S/1000049366.png" alt="SOS EDINHO GUINCHOS" onerror="this.src='https://placehold.co/300x80/ffffff/c1121f?text=SOS+EDINHO+GUINCHOS'">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Início</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#endereco">Atuação</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="https://wa.me/+5584996974417" target="_blank" class="btn-whats-nav"><i class="fab fa-whatsapp"></i> Emergência 24h</a>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-shield-alt"></i> Atendimento Profissional • 24 horas • São Paulo
+      </div>
+      <h1>SOS EDINHO <span>GUINCHOS</span><br>Socorro Imediato na Grande São Paulo</h1>
+      <p class="hero-desc">Atendimento rápido, frota moderna e equipe especializada para todo tipo de emergência veicular. Chegamos em até 30 minutos.</p>
+      <div class="hero-stats">
+        <div><span class="stat-number">24h</span><span class="stat-label">Disponível</span></div>
+        <div><span class="stat-number">30min</span><span class="stat-label">Tempo médio</span></div>
+        <div><span class="stat-number">100%</span><span class="stat-label">Cobertura SP</span></div>
+      </div>
+      <a href="#contato" class="btn-primary"><i class="fas fa-headset"></i> Solicitar atendimento</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://i.im.ge/QMLafCa/1000049334.jpg" alt="SOS EDINHO GUINCHOS - Frota profissional" onerror="this.src='https://placehold.co/550x400/1e3a5f/ffffff?text=SOS+EDINHO+GUINCHOS'">
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="services">
+  <div class="container">
+    <div class="section-header">
+      <h2>Serviços Especializados</h2>
+      <p>Soluções completas para seu veículo com tecnologia e segurança</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-car-crash"></i></div>
+        <h3>Remoção de Acidentes</h3>
+        <p>Guincho plataforma com máxima segurança para veículos sinistrados.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-battery-full"></i></div>
+        <h3>Pane Elétrica e Seca</h3>
+        <p>Entrega de combustível, carga de bateria e troca de pneus no local.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-truck-ramp-box"></i></div>
+        <h3>Transporte de Veículos</h3>
+        <p>Levamos seu carro para oficina, concessionária ou residência.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-motorcycle"></i></div>
+        <h3>Motos e Utilitários</h3>
+        <p>Guincho exclusivo para motos, vans e caminhonetes 4x4.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="endereco" class="address-section">
+  <div class="container address-flex">
+    <div class="address-info">
+      <i class="fas fa-map-marker-alt icon-large"></i>
+      <h3>Base em São Paulo</h3>
+      <p class="address-detail"><strong>Capital e Região Metropolitana</strong><br>Rua Augusta, 1500 - Consolação, São Paulo - SP, 01305-000</p>
+      <p><i class="fas fa-check-circle"></i> Cobertura 24h: Zona Sul, Norte, Leste, Oeste, ABC, Guarulhos e Osasco</p>
+      <p><i class="fas fa-phone-alt"></i> Central de Atendimento: (55) 849697-4417</p>
+      <p><i class="fas fa-envelope"></i> contato@sosedinho.com.br</p>
+    </div>
+    <div class="map-placeholder">
+      <i class="fas fa-location-dot"></i>
+      <span>Grande São Paulo - Cobertura total</span>
+      <small style="color: var(--gray-600);">Guinchos posicionados estrategicamente</small>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="form-section">
+  <div class="container form-card">
+    <h2>Solicite seu Guincho</h2>
+    <p>Preencha o formulário e nossa equipe responderá em instantes</p>
+    <form id="contactForm">
+      <div class="form-group">
+        <label for="nome"><i class="fas fa-user"></i> Nome completo</label>
+        <input type="text" id="nome" placeholder="Ex: Carlos Eduardo Silva" required>
+      </div>
+      <div class="form-group">
+        <label for="telefone"><i class="fab fa-whatsapp"></i> Telefone / WhatsApp</label>
+        <input type="tel" id="telefone" placeholder="(55) 8499999-9999" required>
+      </div>
+      <div class="form-group">
+        <label for="veiculo"><i class="fas fa-car"></i> Modelo do veículo</label>
+        <input type="text" id="veiculo" placeholder="Ex: Honda Civic, Fiat Strada">
+      </div>
+      <div class="form-group">
+        <label for="local"><i class="fas fa-map-pin"></i> Localização</label>
+        <input type="text" id="local" placeholder="Rua, número, bairro - São Paulo" required>
+      </div>
+      <div class="form-group">
+        <label for="problema"><i class="fas fa-clipboard-list"></i> Descreva o problema</label>
+        <textarea rows="3" id="problema" placeholder="Pane seca, pneu furado, acidente, necessidade de guincho..."></textarea>
+      </div>
+      <button type="submit" class="btn-submit"><i class="fab fa-whatsapp"></i> Chamar guincho via WhatsApp</button>
+    </form>
+    <div class="whats-link-form">
+      <i class="fab fa-whatsapp"></i> Atendimento emergencial direto: <a href="https://wa.me/+584996974417" target="_blank">(55) 8499697-4417</a> — 24 horas por dia
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="https://i.im.ge/QMLii8S/1000049366.png" alt="SOS EDINHO GUINCHOS" onerror="this.src='https://placehold.co/300x80/ffffff/c1121f?text=SOS+EDINHO+GUINCHOS'">
+        </div>
+        <p>Atendimento rápido e profissional com frota moderna e equipe treinada para emergências veiculares em toda Grande São Paulo.</p>
+        <div class="footer-cert">
+          <i class="fas fa-shield-alt"></i> Registrado • Seguro total
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+          <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Serviços</a></li>
+          <li><a href="#endereco"><i class="fas fa-chevron-right"></i> Área de atuação</a></li>
+          <li><a href="#contato"><i class="fas fa-chevron-right"></i> Contato emergencial</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <div class="footer-contact-info">
+          <p><i class="fab fa-whatsapp"></i> (55) 8499697-4417</p>
+          <p><i class="fas fa-phone-alt"></i> (55) 849697-4417</p>
+          <p><i class="fas fa-envelope"></i> contato@sosedinho.com.br</p>
+          <p><i class="fas fa-clock"></i> 24 horas • 7 dias por semana</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Redes Sociais</h4>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p style="margin-top: 20px; font-size: 0.75rem; color: var(--gray-500);">Acompanhe nossas ofertas e novidades</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SOS EDINHO GUINCHOS. Todos os direitos reservados.</p>
+      <div class="legal-links">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/+5584996974417" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+  (function() {
+    const form = document.getElementById('contactForm');
+    if (!form) return;
+    const numero = '5584996974417';
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome')?.value.trim() || '';
+      const telefone = document.getElementById('telefone')?.value.trim() || '';
+      const veiculo = document.getElementById('veiculo')?.value.trim() || '';
+      const local = document.getElementById('local')?.value.trim() || '';
+      const problema = document.getElementById('problema')?.value.trim() || '';
+      if (!nome || !telefone || !local) {
+        alert('Por favor, preencha nome, telefone e localização.');
+        return;
+      }
+      let texto = `NOVA SOLICITAÇÃO - SOS EDINHO GUINCHOS%0A%0A`;
+      texto += `Nome: ${encodeURIComponent(nome)}%0A`;
+      texto += `Telefone: ${encodeURIComponent(telefone)}%0A`;
+      texto += `Veículo: ${veiculo ? encodeURIComponent(veiculo) : 'Não informado'}%0A`;
+      texto += `Localização: ${encodeURIComponent(local)}%0A`;
+      texto += `Problema: ${problema ? encodeURIComponent(problema) : 'Não especificado'}%0A%0A`;
+      texto += `Solicitação via site - Atendimento imediato`;
+      const link = `https://wa.me/${numero}?text=${texto}`;
+      window.open(link, '_blank');
+      alert('Redirecionando para o WhatsApp. Nossa equipe irá atendê-lo em instantes.');
+      form.reset();
+    });
+  })();
+</script>
+</body>
+</html>
